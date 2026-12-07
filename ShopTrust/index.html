@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ShopTrust helps shoppers understand warning signs before paying online.">
+  <title>ShopTrust | Spot the Fake Before You Pay</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">S</span><span>Shop<span class="accent">Trust</span><small>SPOT THE FAKE BEFORE YOU PAY</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#epidemic">The Problem</a><a href="#signals">Detection</a>
+      <a href="#score-model">Trust Score</a><a href="#architecture">Architecture</a><a href="#scanner" class="nav-cta">Try Scanner</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HOME -->
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> EXPLAINABLE E-COMMERCE RISK CHECK</div>
+        <h1>Spot the fake<br><span class="gradient-text">before you pay.</span></h1>
+        <p class="hero-lead">ShopTrust helps shoppers examine suspicious storefronts, lookalike domains and risky shopping signals before checkout.</p>
+        <div class="hero-actions"><a class="button primary" href="#scanner">Analyze a website <span>→</span></a><a class="button secondary" href="#how-it-works">How it works</a></div>
+        <div class="hero-note"><span>✓</span> Explainable checks &nbsp; <span>✓</span> Risk score demo &nbsp; <span>✓</span> Safety guidance</div>
+      </div>
+      <div class="hero-visual">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="scan-card">
+          <div class="scan-card-head"><span class="dot green"></span><span class="dot yellow"></span><span class="dot red"></span><span class="muted">shoptrust / scanner</span></div>
+          <div class="scan-url"><span>⌕</span> https://sample-store.example <b>↗</b></div>
+          <div class="score-preview"><div class="ring"><strong>82</strong><small>/100</small></div><div><span class="tag low">LOW RISK DEMO</span><h3>Trust signals look stronger</h3><p>Example result for illustration</p></div></div>
+          <div class="mini-line"><span>Domain signals</span><b>Good</b><i><em style="width:82%"></em></i></div>
+          <div class="mini-line"><span>Store identity</span><b>Review</b><i><em style="width:64%"></em></i></div>
+          <div class="mini-line"><span>Payment signals</span><b>Good</b><i><em style="width:90%"></em></i></div>
+          <div class="card-foot">DEMO PREVIEW · NOT A LIVE WEBSITE CHECK</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SCAM EPIDEMIC -->
+    <section class="section" id="epidemic">
+      <div class="section-heading"><div class="eyebrow">01 / THE PROBLEM</div><h2>The online scam <span class="accent">epidemic.</span></h2><p>Fraudulent storefronts can imitate trusted brands and pressure shoppers into unsafe payments.</p></div>
+      <div class="stats-grid">
+        <article class="stat-card"><strong>$44.3B</strong><span>Global e-commerce fraud losses in 2024</span><small>As cited in the project presentation</small></article>
+        <article class="stat-card"><strong>$107B</strong><span>Projected losses by 2029</span><small>As cited in the project presentation</small></article>
+        <article class="stat-card"><strong>71%</strong><span>Shoppers targeted online</span><small>As cited in the project presentation</small></article>
+        <article class="stat-card"><strong>94%</strong><span>HTTPS padlock illusion</span><small>Project slide highlights that HTTPS alone is not proof of trust</small></article>
+        <article class="stat-card"><strong>8.6 days</strong><span>Average burner-domain lifespan</span><small>As cited in the project presentation</small></article>
+      </div>
+      <p class="source-note">Statistics and attributions are reproduced from the ShopTrust team presentation; they have not been independently verified by this demo.</p>
+    </section>
+
+    <!-- 3. ANATOMY -->
+    <section class="section" id="anatomy">
+      <div class="section-heading"><div class="eyebrow">02 / HOW THE TRAP WORKS</div><h2>Anatomy of a <span class="accent">fake storefront.</span></h2><p>A typical scam journey can move from an attractive offer to an unsafe checkout and then disappear.</p></div>
+      <div class="three-grid">
+        <article class="story-card"><div class="story-number">01</div><div class="story-icon">✦</div><h3>The Lure</h3><p>Social ads promote famous brands at 60–90% off, often with fake countdown timers.</p><span class="story-label">TOO GOOD TO BE TRUE</span></article>
+        <article class="story-card"><div class="story-number">02</div><div class="story-icon">⌁</div><h3>The Checkout Trap</h3><p>Checkout may push irreversible transfers, UPI, crypto or unprotected card forms.</p><span class="story-label">PAYMENT PRESSURE</span></article>
+        <article class="story-card"><div class="story-number">03</div><div class="story-icon">◌</div><h3>The Vanishing Act</h3><p>Nothing ships, support goes silent and the domain may disappear within weeks.</p><span class="story-label">NO SUPPORT / NO DELIVERY</span></article>
+      </div>
+    </section>
+
+    <!-- 4. SIX SIGNALS -->
+    <section class="section" id="signals">
+      <div class="section-heading"><div class="eyebrow">03 / STOREFRONT FORENSICS</div><h2>Six signals worth <span class="accent">checking.</span></h2><p>One signal alone does not prove fraud. Multiple independent warning signs deserve closer investigation.</p></div>
+      <div class="signal-grid">
+        <article class="signal-card"><span class="signal-icon">↗</span><h3>Lookalike URLs</h3><p>Typosquatting, unusual spelling, stuffed hyphens and suspicious domain endings.</p></article>
+        <article class="signal-card"><span class="signal-icon">◎</span><h3>Brand-new domain</h3><p>A domain registered under 30 days may deserve extra scrutiny. WHOIS privacy alone is not proof.</p></article>
+        <article class="signal-card"><span class="signal-icon">⌖</span><h3>Missing identity</h3><p>No verifiable physical address, unclear business details or only a generic contact email.</p></article>
+        <article class="signal-card"><span class="signal-icon">▤</span><h3>Copied policies</h3><p>Refund text that appears copied or names unrelated stores can be a warning sign.</p></article>
+        <article class="signal-card"><span class="signal-icon">▣</span><h3>Unprotected payments</h3><p>Checkout restricted to wire transfer, UPI or crypto without meaningful buyer protection.</p></article>
+        <article class="signal-card"><span class="signal-icon">◷</span><h3>Urgency & price traps</h3><p>Resetting countdown timers and extreme 60–90% discounts can pressure shoppers.</p></article>
+      </div>
+    </section>
+
+    <!-- 5. REVIEW FORENSICS -->
+    <section class="section" id="reviews">
+      <div class="section-heading"><div class="eyebrow">04 / LISTING FORENSICS</div><h2>Planted reviews vs <span class="accent">organic reviews.</span></h2><p>Review patterns can provide clues, but a short sample cannot prove whether a reviewer is genuine.</p></div>
+      <div class="review-columns">
+        <article class="review-panel suspicious"><div class="panel-title"><span class="status-dot danger"></span> BOT / PLANTED SIGNAL EXAMPLES</div>
+          <div class="review"><div class="stars">★★★★★</div><b>user48213 · 3 Nov</b><p>“Great product!! Fast delivery, must buy”</p></div>
+          <div class="review"><div class="stars">★★★★★</div><b>shopper_9921 · 3 Nov</b><p>“Amazing quality, five stars, A+++”</p></div>
+          <small>Possible clues: same-day bursts, generic wording, repeated phrases and mismatched details.</small>
+        </article>
+        <article class="review-panel organic"><div class="panel-title"><span class="status-dot good"></span> ORGANIC REVIEW SIGNAL EXAMPLES</div>
+          <div class="review"><div class="stars">★★★★☆</div><b>Meera S. · 14 Aug</b><p>“Sole unstuck after a month; replaced in 4 days.”</p></div>
+          <div class="review"><div class="stars">★★★☆☆</div><b>Divya R. · 9 Sep</b><p>“Box dented, shoes fine. Runs half a size small.”</p></div>
+          <small>Possible clues: varied dates, specific experiences and balanced ratings.</small>
+        </article>
+      </div>
+      <div class="tool-panel">
+        <div><div class="eyebrow">TRY A BASIC TEXT CHECK</div><h3>Review wording analyser</h3><p>This demo checks simple wording patterns. It is not a trained AI model.</p></div>
+        <div class="tool-input"><textarea id="reviewText" rows="3" placeholder="Paste a sample product review here..."></textarea><button class="button primary" id="reviewButton">Check wording</button><div id="reviewOutput" class="inline-result" aria-live="polite">Your text analysis will appear here.</div></div>
+      </div>
+    </section>
+
+    <!-- 6. SCORE MODEL -->
+    <section class="section" id="score-model">
+      <div class="section-heading"><div class="eyebrow">05 / EXPLAINABLE SCORING</div><h2>How a ShopTrust <span class="accent">score works.</span></h2><p>The proposed model combines five groups of signals into a score from 0 to 100.</p></div>
+      <div class="weight-panel">
+        <div class="weight-row"><div><b>Domain Age & WHOIS Forensics</b><span>30%</span></div><div class="bar"><i style="width:30%"></i></div></div>
+        <div class="weight-row"><div><b>Price Anomaly & Image Reuse</b><span>25%</span></div><div class="bar"><i style="width:25%"></i></div></div>
+        <div class="weight-row"><div><b>Review Timing & NLP Wording</b><span>20%</span></div><div class="bar"><i style="width:20%"></i></div></div>
+        <div class="weight-row"><div><b>Policy & Payment Safety Audit</b><span>15%</span></div><div class="bar"><i style="width:15%"></i></div></div>
+        <div class="weight-row"><div><b>Scam Databases & Reputation</b><span>10%</span></div><div class="bar"><i style="width:10%"></i></div></div>
+      </div>
+      <div class="risk-levels">
+        <article><span class="tag low">75–100 · LOW</span><h3>Lower apparent risk</h3><p>Fewer warning signals in the checks performed. Still verify before paying.</p></article>
+        <article><span class="tag medium">40–74 · MEDIUM</span><h3>Needs review</h3><p>Some warning signs or missing information. Verify independently.</p></article>
+        <article><span class="tag high">0–39 · HIGH</span><h3>High concern</h3><p>Multiple warning signals. Avoid payment until the store is independently verified.</p></article>
+      </div>
+      <p class="source-note">The weights and category boundaries follow the project presentation. The live demo below uses an illustrative weighted calculation from user-entered observations, not live WHOIS or threat-intelligence data.</p>
+    </section>
+
+    <!-- 7. ARCHITECTURE -->
+    <section class="section" id="architecture">
+      <div class="section-heading"><div class="eyebrow">06 / PROPOSED SYSTEM</div><h2>System <span class="accent">architecture.</span></h2><p>The proposed flow moves from collecting page signals to producing an explainable risk verdict.</p></div>
+      <div class="architecture">
+        <article><span>01</span><div class="arch-icon">▣</div><h3>Client Capture</h3><p>Browser extension concept: collect URL, DOM, images and checkout signals.</p></article>
+        <div class="arch-arrow">→</div>
+        <article><span>02</span><div class="arch-icon">⌘</div><h3>Feature Engine</h3><p>Backend and threat intelligence: WHOIS age, SSL information and PhishTank feeds.</p></article>
+        <div class="arch-arrow">→</div>
+        <article><span>03</span><div class="arch-icon">◈</div><h3>Scoring Engine</h3><p>Combine rule-based heuristics with planned machine-learning classifiers.</p></article>
+        <div class="arch-arrow">→</div>
+        <article><span>04</span><div class="arch-icon">✓</div><h3>Risk Verdict</h3><p>Show a 0–100 score with triggered warning signals and explanations.</p></article>
+      </div>
+      <div class="architecture-note"><b>Current MVP:</b> a browser-based demonstration using manually supplied observations and local JavaScript rules. The browser extension, backend and external feeds are proposed integrations, not connected in this version.</div>
+    </section>
+
+    <!-- 8. AI MODULES -->
+    <section class="section" id="ai-modules">
+      <div class="section-heading"><div class="eyebrow">07 / PLANNED ANALYSIS</div><h2>AI & heuristic <span class="accent">modules.</span></h2><p>These are the analysis modules proposed in the presentation.</p></div>
+      <div class="module-grid">
+        <article class="module-card"><span>01</span><h3>NLP Copy & Review Analysis</h3><p>Look for templated wording, review timestamp bursts and copied policy text.</p><label>PLANNED MODULE</label></article>
+        <article class="module-card"><span>02</span><h3>Visual Similarity & Reverse Search</h3><p>Use perceptual image hashing to flag reused catalogue photos across suspected stores.</p><label>PLANNED MODULE</label></article>
+        <article class="module-card"><span>03</span><h3>Price & Discount Anomaly Check</h3><p>Compare listing prices against reference prices to flag extreme discounts.</p><label>PARTIAL DEMO BELOW</label></article>
+        <article class="module-card"><span>04</span><h3>DOM & URL Lexical Risk Scoring</h3><p>Inspect lookalike characters, countdown scripts and checkout/payment patterns.</p><label>PARTIAL URL DEMO BELOW</label></article>
+      </div>
+      <div class="tool-panel price-tool">
+        <div><div class="eyebrow">TRY A PRICE CHECK</div><h3>Discount anomaly calculator</h3><p>Enter a reference price and a sale price to calculate the discount percentage.</p></div>
+        <div class="price-fields"><label>Reference price (₹)<input id="originalPrice" type="number" min="0" placeholder="Example: 10000"></label><label>Selling price (₹)<input id="sellingPrice" type="number" min="0" placeholder="Example: 2000"></label><button class="button primary" id="priceButton">Check discount</button><div id="priceOutput" class="inline-result" aria-live="polite">Your discount analysis will appear here.</div></div>
+      </div>
+    </section>
+
+    <!-- 9. PLAYBOOK -->
+    <section class="section" id="playbook">
+      <div class="section-heading"><div class="eyebrow">08 / SHOPPER PROTECTION</div><h2>Your user <span class="accent">playbook.</span></h2><p>Verify before paying. If you have already paid a suspected scammer, act quickly.</p></div>
+      <div class="playbook-grid">
+        <article class="playbook-card"><div class="playbook-title"><span>01</span><h3>Before you pay <small>UNDER 60 SECONDS</small></h3></div><ol><li>Search the domain name with “scam” and check independent reputation sources.</li><li>Check WHOIS registration age; a very new domain deserves extra scrutiny.</li><li>Reverse-search product photos using Google Lens or TinEye.</li><li>Prefer payment methods with buyer protection and dispute options.</li></ol></article>
+        <article class="playbook-card urgent"><div class="playbook-title"><span>02</span><h3>Already paid? <small>MOVE FAST</small></h3></div><ol><li>Contact your bank or payment provider immediately and ask about blocking or disputing the transaction.</li><li>Save URLs, order IDs, receipts, screenshots and chats.</li><li>Change reused passwords and monitor account statements.</li><li>In India, call <b>1930</b> or report at <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener">cybercrime.gov.in</a>.</li></ol></article>
+      </div>
+    </section>
+
+    <!-- 10. LIVE SCANNER -->
+    <section class="section scanner-section" id="scanner">
+      <div class="section-heading"><div class="eyebrow">09 / INTERACTIVE MVP</div><h2>Check a store with <span class="accent">ShopTrust.</span></h2><p>Enter a URL and select the storefront observations you have made. The demo explains how those signals affect a score.</p></div>
+      <div class="scanner-layout">
+        <form class="scanner-form" id="scannerForm">
+          <label class="field-label" for="siteUrl">Shopping website URL</label>
+          <input id="siteUrl" type="text" placeholder="https://example.com" autocomplete="url">
+          <div class="form-divider"></div><h3>Storefront observations</h3><p class="form-hint">Tick only signals you have actually observed. Do not guess.</p>
+          <label class="check-row"><input type="checkbox" id="recentDomain"><span><b>Domain is under 30 days old</b><small>Domain age has been independently checked.</small></span></label>
+          <label class="check-row"><input type="checkbox" id="missingIdentity"><span><b>Business identity is missing</b><small>No verifiable address or genuine contact details.</small></span></label>
+          <label class="check-row"><input type="checkbox" id="copiedPolicy"><span><b>Policies look copied</b><small>Refund/return wording appears copied or unrelated.</small></span></label>
+          <label class="check-row"><input type="checkbox" id="unsafePayment"><span><b>Payment options seem unsafe</b><small>Only irreversible or unprotected methods are offered.</small></span></label>
+          <label class="check-row"><input type="checkbox" id="fakeUrgency"><span><b>Urgency or extreme discount trap</b><small>Resetting timer or unrealistic discount observed.</small></span></label>
+          <label class="check-row"><input type="checkbox" id="reviewBurst"><span><b>Suspicious review pattern</b><small>Many generic reviews posted in a short burst.</small></span></label>
+          <button class="button primary full-button" type="submit">Analyze website <span>→</span></button>
+        </form>
+        <div class="result-panel" id="scannerResult" aria-live="polite">
+          <div class="result-empty"><div class="empty-icon">⌕</div><h3>Your report will appear here</h3><p>Submit a URL and the observations to see an illustrative risk assessment.</p></div>
+        </div>
+      </div>
+      <p class="disclaimer">Important: This prototype does not visit or scan the entered website. It checks URL text in your browser and combines it with the observations you select. It does not verify domain age, SSL certificates, business identity, policies, reviews, payment systems, images or scam databases. A low-risk result is not a guarantee of safety.</p>
+    </section>
+
+    <section class="closing section" id="about">
+      <div class="closing-mark">S</div><div class="eyebrow">LAMBDA LIONS · SHOPTRUST</div><h2>Pause. Verify. <span class="accent">Pay Safe.</span></h2><p>Thirty seconds of verification can save weeks of chasing a refund.</p>
+      <a class="button secondary" href="#home">Back to top ↑</a>
+      <div class="team"><b>Team members</b><span>Nandini Priya G · Roopa Bajantri · Kavana Y B · M V Saisanjana</span></div>
+    </section>
+  </main>
+
+  <footer class="footer"><span>SHOPTRUST © 2026 · LAMBDA LIONS</span><span>EXPLAINABLE RISK SCORING BEFORE CHECKOUT</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
